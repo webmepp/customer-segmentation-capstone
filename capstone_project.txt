@@ -1,0 +1,180 @@
+
+Project 1: Customer Research & Market Insights Analytics
+
+
+COMPANY SCENARIO
+
+You are a Junior Data Scientist working for a market research and business consulting company.
+
+The company helps businesses understand their customers, improve products, and make smarter business decisions using data.
+
+A new client wants to understand customer behavior, satisfaction, purchasing patterns, and factors affecting customer loyalty.
+
+Your responsibility is to analyze the survey and customer data to provide actionable business insights.
+
+PROJECT STRUCTURE (DATA SCIENCE PIPELINE)
+SECTION 1: DATA INSPECTION
+Objective: Understand the dataset before analysis.
+
+Tasks
+Load dataset
+Display first and last rows
+Check dataset dimensions
+Display data types
+Identify missing values
+Check duplicate records
+Generate descriptive statistics
+
+
+SECTION 2: DATA CLEANING
+Objective: Ensure high-quality data for analysis.
+
+Tasks
+Remove duplicate responses
+Handle missing values
+Standardize gender entries
+Standardize customer location names
+Convert income into numeric format
+Remove impossible ages
+Handle inconsistent satisfaction ratings
+
+Note: These tasks are not limited.
+
+SECTION 3: EXPLORATORY DATA ANALYSIS (EDA)
+Objective: Understand customer behaviour and business opportunities.
+
+Required Analysis
+1. Customer Age Distribution
+
+2. Customer Satisfaction Ratings
+
+3. Average Spending by Customer Segment
+
+4. Income vs Annual Spending
+
+5. Customer Retention by Region
+
+6. Preferred Communication Channel
+
+7. Correlation Heatmap
+
+Add Any Other Two Visualizations that help answer important business questions.
+
+BUSINESS QUESTIONS
+Which customer segment should the client target?
+What factors drive customer satisfaction?
+Which regions generate the highest customer loyalty?
+Does income influence spending behaviour?
+Which communication channel should marketing prioritize?
+Which customer groups are at risk of leaving?
+
+
+FINAL RECOMMENDATIONS
+
+Provide at least 5 business recommendations.
+
+
+Expected Deliverables
+
+Cleaned Dataset
+Jupyter Notebook
+Full ReadMe documentation
+Presentation slides
+All available in the submitted Git repository link
+
+
+
+
+
+
+
+-----------------------------------------------------------------------------------------------------
+
+PROJECT 2: Football Club Player Recruitment & Performance Analytics
+
+
+COMPANY SCENARIO...
+
+You are a Junior Data Scientist working for a professional football club similar to Manchester City, Chelsea, Arsenal, or Real Madrid.
+
+The club plans to strengthen its squad before the next transfer window.
+
+Management wants to use data instead of relying only on scouts to identify talented players and understand what makes players valuable.
+
+Your job is to analyze player statistics and provide recommendations for recruitment and squad improvement.
+
+
+PROJECT STRUCTURE (DATA SCIENCE PIPELINE)
+SECTION 1: DATA INSPECTION
+Objective: Understand the dataset before performing any analysis.
+
+Tasks
+Load the dataset
+Display the first and last five rows
+Check dataset shape
+Display column names
+Check data types
+Identify missing values
+Check duplicate records
+Generate descriptive statistics
+
+NB: Use web scraping to source data if necessary
+
+SECTION 2: DATA CLEANING
+Objective: Prepare clean and reliable data for analysis.
+
+Tasks
+Remove duplicate players
+Handle missing values
+Standardize player positions
+Fix inconsistent club names
+Convert market value into numeric format
+Remove impossible ages or salaries
+Correct nationality inconsistencies
+
+Note: These tasks are not limited. Perform any additional cleaning where necessary.
+
+SECTION 3: EXPLORATORY DATA ANALYSIS (EDA)
+Objective: Discover player performance patterns.
+
+Required Analysis
+1. Top 15 Most Valuable Players
+
+2. Average Market Value by Position
+
+3. Age Distribution
+
+4. Goals vs Market Value
+
+5. Assists by Position
+
+6. Top Clubs Producing Valuable Players
+
+7. Correlation Heatmap
+
+Add Any Other Two Visualizations that provide business value.
+
+BUSINESS QUESTIONS
+
+Which players should the club target for recruitment?
+Which positions need reinforcement?
+Does age significantly affect player value?
+Which performance metrics influence market value the most?
+Which clubs consistently develop elite talent?
+Which players appear undervalued based on their performance?
+
+
+FINAL RECOMMENDATIONS
+
+Provide at least 5 business recommendations.
+
+
+Expected Deliverables
+
+Cleaned Dataset
+Jupyter Notebook
+Full ReadMe documentation
+Presentation slides
+All available in the submitted Git repository link
+
+
